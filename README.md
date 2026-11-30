@@ -124,6 +124,14 @@ CCNA · TCP/IP · Routing & Switching · Low-Latency Architecture · Predictive 
   <img src="https://img.shields.io/badge/Contributions-1184-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="1184 contributions"/>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SRBaggari/srbaggari/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SRBaggari/srbaggari/output/github-contribution-grid-snake.svg"/>
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SRBaggari/srbaggari/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</p>
+
 ---
 
 <p align="center"><i>Always open to collaborating on LLMs, AI security and applied ML research. Feel free to reach out!</i></p>
