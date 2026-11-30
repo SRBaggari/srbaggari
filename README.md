@@ -18,8 +18,6 @@ I'm a Computer Science undergraduate at **Vardhaman College of Engineering** (CG
 - 🔐 Built a framework that measures psychological manipulation in cyber attacks (**0.9555 ROC-AUC**)
 - 📉 Built an observability system that detects **reasoning drift in LLMs**
 - 🗃️ Built a **fully local multi-agent Text-to-SQL** engine
-- 🏆 Won **2 national hackathons**
-- 📄 **2 peer-reviewed publications** and **6 preprints**
 
 ---
 
@@ -93,11 +91,8 @@ CCNA · TCP/IP · Routing & Switching · Low-Latency Architecture · Predictive 
 
 ## 🏆 Achievements
 
-- 🥇 **Winner**, Innovasia National Hackathon 2026
-- 🥇 **Winner**, Gen AI National Hackathon 2025
 - 🏅 **National Finalist**, HackIndia National Hackathon 2025
 - 🎯 **Participant**, Vynedam Talent Hunt 2K26 (36-hour national hackathon), Jul 2026
-- 📄 **2 peer-reviewed publications** and **6 preprints**
 
 ---
 
@@ -126,12 +121,7 @@ CCNA · TCP/IP · Routing & Switching · Low-Latency Architecture · Predictive 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=srbaggari&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srbaggari&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=srbaggari&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://img.shields.io/badge/Contributions-1184-1A1B27?style=for-the-badge&logo=github&logoColor=white" alt="1184 contributions"/>
 </p>
 
 ---

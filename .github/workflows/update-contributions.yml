@@ -1,0 +1,46 @@
+name: Update contributions badge
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # every day at 00:00 UTC
+  workflow_dispatch: # lets you run it manually from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch contribution count (last year, same as profile)
+        id: count
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          total=$(gh api graphql -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar { totalContributions }
+                }
+              }
+            }' -f login="${{ github.repository_owner }}" \
+            --jq '.data.user.contributionsCollection.contributionCalendar.totalContributions')
+          echo "total=$total" >> "$GITHUB_OUTPUT"
+
+      - name: Update README badge
+        run: |
+          sed -i -E "s/Contributions-[0-9]+-/Contributions-${{ steps.count.outputs.total }}-/; s/alt=\"[0-9]+ contributions\"/alt=\"${{ steps.count.outputs.total }} contributions\"/" README.md
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update contributions badge to ${{ steps.count.outputs.total }}"
+          git push
